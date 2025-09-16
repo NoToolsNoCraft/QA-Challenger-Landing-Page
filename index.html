@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QA Challenger - Chrome Extension</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --text-color: #e0e0e0;
+            --primary-color: #4CAF50;
+            --hover-color: #66bb6a;
+            --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            font-family: var(--font-family);
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            width: 100%;
+            background-color: var(--card-bg);
+            border-bottom: 2px solid var(--primary-color);
+        }
+
+        header h1 {
+            font-size: 3em;
+            color: var(--primary-color);
+            margin: 0;
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: #bdbdbd;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            padding: 20px;
+            box-sizing: border-box;
+            flex-grow: 1;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            margin-bottom: 20px;
+        }
+
+        .card h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        .card p {
+            line-height: 1.6;
+        }
+
+        .cta-section {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .cta-button {
+            background-color: var(--primary-color);
+            color: #fff;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            text-decoration: none;
+        }
+
+        .cta-button:hover {
+            background-color: var(--hover-color);
+            transform: translateY(-2px);
+        }
+
+        footer {
+            width: 100%;
+            text-align: center;
+            padding: 20px;
+            background-color: var(--card-bg);
+            border-top: 1px solid var(--primary-color);
+            margin-top: auto;
+        }
+
+        footer p {
+            margin: 5px 0;
+            font-size: 0.9em;
+        }
+
+        footer a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: var(--hover-color);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>QA Challenger 🚀</h1>
+        <p>Your daily dose of QA knowledge.</p>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>What is QA Challenger?</h2>
+            <p>
+                QA Challenger is a powerful and free Chrome extension designed for quality assurance professionals, developers, and students.
+                It delivers a new QA-related quiz question every day, helping you stay sharp on topics like Cypress, Postman, and more.
+                Just click the extension icon to get a new question and challenge yourself!
+            </p>
+        </section>
+
+        <section class="cta-section">
+            <h3>Ready to level up your QA skills?</h3>
+            <button id="install-button" class="cta-button">Install QA Challenger Now!</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 QA Challenger. All rights reserved.</p>
+        <p>Created by <a href="https://www.linkedin.com/in/petar-skrbic/" target="_blank">Petar Skrbic</a></p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const installButton = document.getElementById('install-button');
+
+            if (installButton) {
+                installButton.addEventListener('click', () => {
+                    window.open('https://chromewebstore.google.com/detail/qa-challenger/onddmojaccgkkpefpkhiccljnjobihbn?authuser=1&hl=en', '_blank');
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>
